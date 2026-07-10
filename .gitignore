@@ -1,0 +1,132 @@
+# === Virtual Environments ===
+.venv/
+venv/
+venv_cuda/
+venv_cuda_310/
+venv_cuda_311/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+*.egg
+dist/
+build/
+
+# === IDE / OS ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# === Data (hosted on Zenodo) ===
+*.h5
+*.hdf5
+*.nc
+
+# === Checkpoints & models (Zenodo-hosted) ===
+checkpoints/
+models/
+*.pth
+*.pt
+!laws/priors/**/*.pt
+!Bayesian/priors/**/*.pt
+
+# === Archives ===
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.tgz
+
+# === Publications figures (large) ===
+*.tiff
+*.tif
+* - Copy.*
+cosmic_equalizer_v3.gif
+fig1_*
+fig2_*
+fig3_*
+fig4_*
+fig5_*
+fig6_*
+reliability_diagram.png
+blind_test_2026_statistics.png
+figure4_*.png
+fig_esin_*.pdf
+xai_attention_*.png
+xai_attention_*.pdf
+
+# === Private binaries ===
+*.docx
+*.doc
+~$*
+
+# === Temp / Debug ===
+debug/
+scratch/
+temp_script/
+debug_r1/
+_f1_archive/
+tmp_*
+temp_*
+logs/*.log
+*.log
+catboost_info/
+
+# === Large docs ===
+training_log_audit.md
+checkpoint_reference_audit.md
+repository_evidence_search.md
+negative_evidence_audit.md
+checkpoint_architecture_recovery.md
+AUDIT_TEKNIS_KOMPREHENSIF.md
+h1r_v2_dashboard.html
+
+# === Derived CSVs ===
+csv_dates.csv
+predictions_*.csv
+smoke_test_predictions_*.csv
+v3_all_tensors.csv
+v3_blind_test_report.csv
+v3_precision_audit.csv
+v3_training_metrics_audit.csv
+v3_storm_candidates.csv
+v3_storm_matches.csv
+v3_binary_cm_th030.csv
+v3_confusion_matrix_final.csv
+h3a.1_temporal_attrition.csv
+h3a_paired_event_detail.csv
+h5_dates.csv
+magnitu_s0_catalog_declustered.csv
+blind_test_2026_results.csv
+station_wise_mae_v9_5.csv
+station_list.txt
+network_availability.csv
+availability_matrix_2024_2025.csv
+footprint_2024_2025_event_level.csv
+detection_lineage_audit.csv
+final_transparent_audit.txt
+calibration_results.txt
+kp_index_*.csv
+cosmic_features_v3.csv
+gate_b_alignment_detail.csv
+checkpoint_inventory_phase0a.csv
+station_year_coverage.csv
+agreement_matrix.csv
+activation_equivalence_report.csv
+lgbm_gain_importance_h3_2c.csv
+shap_importance_h3_2c.csv
+
+# === Docker misc ===
+WindsurfAPI/.docker-data/
+
+# === Secrets ===
+.env
+*.env.local
+*.key
