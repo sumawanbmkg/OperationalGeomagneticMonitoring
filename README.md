@@ -1,3 +1,4 @@
+<img width="2752" height="1536" alt="PIMES_Earthquake_Precursor_Detection_Runtime" src="https://github.com/user-attachments/assets/3dde0f9c-b3da-48dc-9682-964d47fc0bcc" />
 # Operational Geomagnetic Monitoring
 
 > A spatio-temporal deep learning framework for earthquake early warning using
